@@ -1,4 +1,4 @@
 # README.md
-git config --global user.name "sittichaide9-create"
-git config --global user.email "sittichaide9@gmail.com"
+git config --global user.name "diabloz1570ff-cmyk"
+git config --global user.email "diabloz1570ff@gmail.com"
 git config --
